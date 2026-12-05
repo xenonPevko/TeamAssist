@@ -1,0 +1,4 @@
+.env
+*.db
+report.csv
+__pycache__/
